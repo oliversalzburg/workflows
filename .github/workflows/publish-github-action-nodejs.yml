@@ -116,7 +116,7 @@ jobs:
 
       - name: Generate GitHub release
         if: success() && inputs.wants-github-release
-        uses: oliversalzburg/action-automatic-semantic-releases@043a3fe26afb3631c695bc514dab236dcd5d61d5 # main
+        uses: oliversalzburg/action-automatic-semantic-releases@2fd1f1e556f70b556270405b9f76712ca8581707 # main
         with:
           automatic-release-tag: ${{ inputs.is-canary && 'next' || null }}
           draft: ${{ inputs.draft-only }}
